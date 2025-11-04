@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<link th:href="@{/css/home.css}" rel="stylesheet" type="text/css">
+</head>
+<body>
+
+   
+    
+    
+    <nav>
+        <ul class="nav">
+        <li><a href="rajesh">Home</a></li>
+            <li><a href="createpage">New-Account</a></li>
+            <li><a href="checkbalancepage">Balance</a></li>
+            <li><a href="depositpage">Deposit</a></li>
+            <li><a href="withdrawpage">Withdraw</a></li>
+            <li><a href="transferpage">Transfer</a></li>
+            <li><a href="deletepage">Close-a/c</a></li>
+            <li><a href="about">Contact-us</a></li>
+        </ul>
+    </nav>
+         
+        <h1 class="kk">
+    <span th:text="${'Welcome, ' + name}">[Name]</span>
+</h1>
+
+          
+          
+<table class="table">
+    <thead>
+  
+        <tr>
+            <th>S.No</th>
+            <th>Account No</th>
+            <th>Name</th>
+            <th>Amount</th>
+            <th>Address</th>
+            <th>Phone No</th>
+        </tr>
+    </thead>
+   
+        <tbody>
+        <tr th:if="${project != null}">
+            <td th:text="${project.sno}"></td>
+            <td th:text="${project.acno}"></td>
+            <td th:text="${project.name}"></td>
+            <td th:text="${project.amount}"></td>
+            <td th:text="${project.address}"></td>
+            <td th:text="${project.phno}"></td>
+        </tr>
+        <tr th:if="${project == null}">
+            <td colspan="6">No data found for the specified account number.</td>
+        </tr>
+    </tbody>
+
+  
+</table>
+             
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Home2 Page</title>
+    <link th:href="@{/css/about.css}" rel="stylesheet" type="text/css">
+</head>
+<body>
+    <nav>
+        <ul class="nav">
+        <li><a href="rajesh">Home</a></li>
+            <li><a th:href="@{/api/createpage}">New-Account</a></li>
+            <li><a th:href="@{/api/checkbalancepage}">Balance</a></li>
+            <li><a th:href="@{/api/depositpage}">Deposit</a></li>
+            <li><a th:href="@{/api/withdrawpage}">Withdraw</a></li>
+           <li> <a th:href="@{/api/transferpage}">Transfer</a></li>
+            
+            <li><a th:href="@{/api/deletepage}">Close-a/c</a></li>
+            <li><a th:href="@{/api/about}">Contact-us</a></li>
+        </ul>
+    </nav>
+    <h1 align="center">Welcome to Varmastyle Bank</h1>
+    <p align="center">We have numerous branches including both domestic and international locations:</p>
+    <marquee align="center">
+        <h3>
+            <span class="line1">veerepalli</span> &nbsp; &nbsp; 
+            <span class="line2">Hydrabad</span> &nbsp; &nbsp; 
+            <span class="line3">Vizag</span> &nbsp;&nbsp; 
+            <span class="line1">Bangalore</span> &nbsp;&nbsp; 
+            <span class="line2">Karnataka</span> &nbsp;&nbsp;
+            <span class="line3">mumbai</span> &nbsp;&nbsp;
+            <span class="line1">Chennai</span> &nbsp;&nbsp; 
+            <span class="line2">USA</span> &nbsp;&nbsp;
+            <span class="line3">Canada</span> &nbsp;&nbsp;
+            <span class="line1">UK</span> &nbsp;&nbsp; 
+            <span class="line2">Dubai</span> &nbsp;&nbsp;
+            <span class="line3">China</span> &nbsp;&nbsp; 
+            <span class="line1">Russia</span> &nbsp;&nbsp; 
+            <span class="line2">London</span> &nbsp;&nbsp;
+            <span class="line3">Paris</span> &nbsp;&nbsp;
+            <span class="line1">Singapore</span> &nbsp;&nbsp; 
+            <span class="line2">Sydney</span> &nbsp;&nbsp;
+            <span class="line3">Bankok</span> &nbsp;&nbsp; 
+            <span class="line1">New-york</span> &nbsp;&nbsp;
+            <span class="line2">Pune</span> &nbsp;&nbsp;
+            <span class="line3">Japan</span>
+        </h3>
+    </marquee>
+    <br/><br/>
+    <p class="p1">Our bank provides low-interest loans and many more other features.</p><br/>
+    <p class="p2">From your child's birth onwards, if you deposit 3000 rupees every month, then after 18 years, our bank will provide 11 lakhs.</p><br/>
+    <p class="p3">There are many more features in our bank. 
+        &nbsp; <span style="background-color:white; padding:10px;">Please consult the bank manager</span> &nbsp; 
+        Thank you for choosing us!
+    </p><br/>
+    <h3 align="center">
+        <button style="cursor: pointer; background-color: orange; padding: 20px;" >
+            Thanking-You
+        </button>
+    </h3>
+    <br/><br/>
+    <p class="r">Regards,</p>
+    <p class="blinking">LAKKAMRAJU VENKATA RAJESH VARMA</p>
+    <span class="cursive">Varmastyle</span>
+</body>
+</html>

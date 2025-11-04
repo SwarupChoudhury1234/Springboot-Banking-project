@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Transfer Page</title>
+    <link th:href="@{/css/home2.css}" rel="stylesheet" type="text/css">
+</head>
+<body>
+    <nav>
+        <ul class="nav">
+        <li><a href="rajesh">Home</a></li>
+            <li><a href="createpage">New-Account</a></li>
+            <li><a href="checkbalancepage">Balance</a></li>
+            <li><a href="depositpage">Deposit</a></li>
+            <li><a href="withdrawpage">Withdraw</a></li>
+            <li><a href="transferpage">Transfer</a></li>
+            <li><a href="deletepage">Close-a/c</a></li>
+            <li><a href="about">Contact-us</a></li>
+        </ul>
+    </nav>
+
+    <div>
+        <h1 th:if="${message}" th:text="${message}">Transfer Successful!</h1>
+        
+        <h1 th:if="${senderName}" th:text="'Sender: ' + ${senderName}">Sender Name</h1>
+        <h1 th:if="${receiverName}" th:text="'Receiver: ' + ${receiverName}">Receiver Name</h1>
+        
+        <h1 th:if="${amount}" th:text="'Amount Transferred: ' + ${amount}">Amount Transferred</h1>
+        
+        <h1 th:if="${errorMessage}" th:text="${errorMessage}" style="color: red;">Error</h1>
+    </div>
+</body>
+</html>

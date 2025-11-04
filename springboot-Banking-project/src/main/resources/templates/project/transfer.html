@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<link rel="stylesheet" type="text/css" th:href="@{/css/transfer.css}" />
+</head>
+<body>
+
+<form th:action="@{/api/transfer}" method="post">
+<h2>Transfer form</h2>
+<fieldset>
+<legend>Transfer money from one account to another account</legend>
+<table><tr><td>
+    <label>Enter sender Account-no</label></td>
+   <td> <input type="text" name="senderno" required/></td></tr>
+
+   <tr><td> <label>Enter receiver Account-no</label></td>
+   <td> <input type="text" name="receiverno" required/></td></tr>
+
+  <tr><td>  <label>Amount</label></td>
+ <td>   <input type="text" name="amount" required/></td></tr>
+
+ <tr><td><a href="rajesh">Home</a></td><td>  <input type="submit" value="Transfer"></td></tr></table></fieldset>
+</form>
+
+</body>
+</html>

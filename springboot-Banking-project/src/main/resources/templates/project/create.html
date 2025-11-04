@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+ <link rel="stylesheet" type="text/css" th:href="@{/css/create.css}" />
+ 
+    <script>
+        function validateForm() {
+            var pwd = document.getElementById("pwd").value;
+            var cnfpwd = document.getElementById("cnfpwd").value;
+
+            if (pwd !== cnfpwd) {
+                alert("Passwords do not match!");
+                return false;  
+            }
+            return true;  
+        }
+        
+        
+
+        function clearForm() {
+            document.getElementById("pwd").value = '';
+            document.getElementById("cnfpwd").value = '';
+            document.querySelectorAll("input[type='text'], input[type='number'], input[type='tel']").forEach(input => input.value = '');
+            document.querySelectorAll("input[type='radio']").forEach(input => input.checked = false);
+        }
+    </script>
+    
+</head>
+<body>
+<h1>New person Details</h1>
+
+ <form action="create"  method="post" th:object="${project}"  onsubmit="return validateForm()">
+ <table>
+ <tr>
+ <td><label>Account-Number</label></td>
+ <td><input type="number" th:field="*{acno}" required/></td></tr>
+ 
+ <tr>
+ <td><label>Name</label></td>
+ <td><input type="text" th:field="*{name}" required /></td></tr>
+ 
+ <tr>
+ <td><label>Password</label></td>
+ <td><input type="password"  id="pwd" th:field="*{pwd}" required /></td></tr>
+ 
+ <tr>
+ <td><label>Conform-password</label></td>
+ <td><input type="password" id="cnfpwd"  th:field="*{cnfpwd}" required/></td></tr>
+ 
+ <tr>
+ <td><label>Amount</label></td>
+ <td><input type="number" th:field="*{amount}" required/></td></tr>
+ 
+ <tr>
+ <td><label>E-mail</label></td>
+ <td><input type="text" th:field="*{email}" required/></td></tr>
+ 
+ <tr>
+ <td><label>Gender</label></td>
+ <td><input type="radio" th:field="*{gender}" value="male"/>Male
+      <input type="radio" th:field="*{gender}" value="female"/>Female</td></tr>
+      
+      <tr>
+      <td><label>Phone-Number</label></td>
+      <td><input type="tel" th:field="*{phno}" required/></td></tr>
+      
+      <tr><td><label>Address</label></td>
+      <td><input type="text" th:field="*{address}" required/></td></tr>
+      
+      <tr>
+      <td ><button  onclick="window.location.href='rajesh'" class="bt">Home</button></td>
+      
+     <td> <button class="but">submit</button></td>
+      <td><button type="button" onclick="clearForm()" class="btt">Clear</button></td>
+ </table>
+ </form>
+</body>
+</html>

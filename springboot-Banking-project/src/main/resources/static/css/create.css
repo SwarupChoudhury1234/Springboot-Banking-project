@@ -1,0 +1,37 @@
+@charset "UTF-8";
+
+h1{
+	text-align:center
+}
+
+tr{
+	text-align:center;
+	
+}
+table{
+	margin:0 auto
+}
+
+button{
+	margin-top:10px;
+	margin-left:-20%;
+	background-color:red;
+	color:white;
+	cursor:pointer;
+}
+
+.but{
+	background-color:green;
+	color:whitr;
+	cursor:pointer;
+	margin-left:-30px;
+}
+
+.bt{
+	background-color:blue;
+	margin-left:-30px;
+}
+
+.btt{
+	margin-left:-50px;
+}

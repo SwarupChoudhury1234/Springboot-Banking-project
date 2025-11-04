@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Close Account</title>
+    <link rel="stylesheet" type="text/css" th:href="@{/css/check.css}" />
+</head>
+<body>
+
+<h1>Removing Account</h1>
+<form action="#" th:action="@{/api/delete}" method="post">
+    <label>Account Number:</label>
+    <input type="number" name="acno" required><br>
+    <a href="rajesh">Home</a>
+    <button type="submit">Delete</button>
+</form>
+
+</body>
+</html>

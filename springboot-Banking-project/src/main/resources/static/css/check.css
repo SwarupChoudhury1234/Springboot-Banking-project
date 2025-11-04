@@ -1,0 +1,24 @@
+@charset "UTF-8";
+
+h1{
+	text-align:center;
+}
+
+form{
+	margin-left:40%;
+}
+
+button{
+	margin-left:10%;
+	margin-top:20px;
+	cursor:pointer;
+	background-color:black;
+	color:white;
+}
+
+a{
+	background-color:blue;
+	color:white;
+	padding:1px;
+	text-decoration:none;
+}

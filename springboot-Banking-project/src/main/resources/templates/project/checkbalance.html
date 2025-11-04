@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+ <link rel="stylesheet" type="text/css" th:href="@{/css/check.css}" />
+</head>
+<body>
+
+<h1>Check Balance</h1>
+<form action="#" th:action="@{/api/checkbalance}" method="post">
+    <label>Account Number:</label>
+    <input type="number" name="acno" required><br>
+    
+    <a href="rajesh">Home</a>
+    <button type="submit">View Balance</button>
+</form>
+
+
+
+</body>
+</html>

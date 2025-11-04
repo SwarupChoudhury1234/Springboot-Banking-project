@@ -1,0 +1,38 @@
+@charset "UTF-8";
+
+h2{
+	text-align:center;
+}
+table{
+	margin:0 auto;
+}
+tr{
+	text-align:center;
+}
+td{
+	padding:5px;
+}
+
+input[type=text]{
+	margin-left:20px;
+}
+
+input[type=submit]{
+	margin-top:10px;
+	margin-left:0%;
+	background-color:black;
+	color:white;
+	cursor:pointer;
+}
+fieldset{
+	width:40%;
+	margin:0 auto;
+}
+
+a{
+	text-decoration:none;
+	padding:1px;
+	background-color:blue;
+	color:white;
+	margin-top:140%;
+}

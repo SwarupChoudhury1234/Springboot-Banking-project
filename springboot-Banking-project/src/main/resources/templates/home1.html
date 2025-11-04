@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+  <link th:href="@{/css/home1.css}" rel="stylesheet" type="text/css">
+</head>
+<body>
+
+ 
+    
+    <nav>
+        <ul class="nav">
+        <li><a href="rajesh">Home</a>
+            <li><a href="createpage">New-Account</a></li>
+            <li><a href="checkbalancepage">Balance</a></li>
+            <li><a href="depositpage">Deposit</a></li>
+            <li><a href="withdrawpage">Withdraw</a></li>
+            <li><a href="transferpage">Transfer</a></li>
+            <li><a href="deletepage">Close-a/c</a></li>
+            <li><a href="about">Contact-us</a></li>
+        </ul>
+    </nav>
+
+ <h1 th:text="${'Welcome, ' + name}">Welcome, User</h1>
+
+<div class="div">
+<h4>Balance Info</h4>
+<p  th:text="${depositamount}">Balance: [totalamount]</p></div>
+
+
+
+<!-- Display messages -->
+<div th:if="${message}" th:text="${message}"></div>
+<div th:if="${errorMessage}" th:text="${errorMessage}"></div>
+</body>
+</html>
